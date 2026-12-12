@@ -245,7 +245,7 @@ h1 span {
 .image-placeholder {
     display: block;
     width: 100%;
-    aspect-ratio: 16 / 9;
+    height: clamp(160px, 22vw, 240px);
 }
 
 .project-card img {
