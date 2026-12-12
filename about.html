@@ -9,48 +9,51 @@
 <body>
 
     <header>
-        <nav>
-            <h2>Eltun</h2>
-            <div>
+        <nav aria-label="Primary navigation">
+            <h2><a class="brand" href="index.html">ELTUN<span>.</span></a></h2>
+            <div class="nav-links">
                 <a href="index.html">Home</a>
-                <a href="about.html">About</a>
+                <a href="about.html" aria-current="page">About</a>
                 <a href="projects.html">Projects</a>
             </div>
         </nav>
     </header>
 
-    <main class="container">
-        <section class="hero">
+    <main class="container page-content">
+        <section class="page-hero">
+            <p class="eyebrow">GET TO KNOW ME</p>
             <h1>About Me</h1>
-            <p>
+            <p class="page-intro">
                 I am a student at ADA University with an interest in
                 engineering, technology, innovation, and business.
             </p>
         </section>
 
-        <section>
-            <h2>My Background</h2>
-            <p>
-                I enjoy learning how technology works and how engineering
-                can solve real-world problems. I am particularly interested
-                in developing practical skills through projects and teamwork.
-            </p>
-        </section>
+        <div class="about-grid">
+            <section class="content-card">
+                <h2>My Background</h2>
+                <p>
+                    I enjoy learning how technology works and how engineering
+                    can solve real-world problems. I am particularly interested
+                    in developing practical skills through projects and teamwork.
+                </p>
+            </section>
 
-        <section>
-            <h2>Education</h2>
-            <p>ADA University — Electrical and Electronics Engineering</p>
-        </section>
+            <section class="content-card">
+                <h2>Education</h2>
+                <p>ADA University — Electrical and Electronics Engineering</p>
+            </section>
 
-        <section>
-            <h2>Interests & Activities</h2>
-            <ul>
-                <li>Engineering and technology</li>
-                <li>Business and innovation</li>
-                <li>Problem-solving</li>
-                <li>Learning through practical projects</li>
-            </ul>
-        </section>
+            <section class="content-card">
+                <h2>Interests &amp; Activities</h2>
+                <ul>
+                    <li>Engineering and technology</li>
+                    <li>Business and innovation</li>
+                    <li>Problem-solving</li>
+                    <li>Learning through practical projects</li>
+                </ul>
+            </section>
+        </div>
     </main>
 
     <footer>

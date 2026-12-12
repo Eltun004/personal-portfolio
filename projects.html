@@ -9,63 +9,78 @@
 <body>
 
     <header>
-        <nav>
-            <h2>Eltun</h2>
-            <div>
+        <nav aria-label="Primary navigation">
+            <h2><a class="brand" href="index.html">ELTUN<span>.</span></a></h2>
+            <div class="nav-links">
                 <a href="index.html">Home</a>
                 <a href="about.html">About</a>
-                <a href="projects.html">Projects</a>
+                <a href="projects.html" aria-current="page">Projects</a>
             </div>
         </nav>
     </header>
 
-    <main class="container">
+    <main class="container page-content">
 
-        <section class="hero">
+        <section class="page-hero">
+            <p class="eyebrow">SELECTED WORK</p>
             <h1>My Projects</h1>
-            <p>
+            <p class="page-intro">
                 Welcome to my project portfolio. Here I present my
                 academic work, practical experiences, and interests
                 in engineering and technology.
             </p>
         </section>
 
-        <section>
-            <h2>Project 1 — Personal Website</h2>
-            <p>
-                I developed this personal portfolio website using
-                HTML and CSS. Its purpose is to introduce my background,
-                present my interests, and showcase my academic projects.
-            </p>
-            <img src="images/website.jpg"
-                 alt="Personal portfolio website"
-                 style="max-width:100%; height:auto;">
-        </section>
+        <div class="projects-grid">
+            <article class="project-card">
+                <img src="images/website.jpg"
+                     alt="Breadboard circuit being assembled for the website project"
+                     width="1206"
+                     height="663">
+                <div class="project-card-body">
+                    <p class="project-number">PROJECT 01</p>
+                    <h2>Personal Website</h2>
+                    <p>
+                        I developed this personal portfolio website using
+                        HTML and CSS. Its purpose is to introduce my background,
+                        present my interests, and showcase my academic projects.
+                    </p>
+                </div>
+            </article>
 
-        <section>
-            <h2>Project 2 — Hour of Code</h2>
-            <p>
-                This activity introduced me to programming through
-                interactive coding exercises. It helped me understand
-                basic programming concepts and develop problem-solving skills.
-            </p>
-            <img src="images/hour-of-code.jpg"
-                 alt="Hour of Code project"
-                 style="max-width:100%; height:auto;">
-        </section>
+            <article class="project-card">
+                <img src="images/hour-of-code.jpg"
+                     alt="Student participating in the Hour of Code"
+                     width="2622"
+                     height="1206">
+                <div class="project-card-body">
+                    <p class="project-number">PROJECT 02</p>
+                    <h2>Hour of Code</h2>
+                    <p>
+                        This activity introduced me to programming through
+                        interactive coding exercises. It helped me understand
+                        basic programming concepts and develop problem-solving skills.
+                    </p>
+                </div>
+            </article>
 
-        <section>
-            <h2>Project 3 — Robotics</h2>
-            <p>
-                This project allowed me to explore robotics and the
-                application of engineering principles. It helped me
-                understand how technology can be used to solve
-                practical problems.
-            </p>
-            <img src="images/robotics.jpg"
-                 alt="Robotics project"
-                 style="max-width:100%; height:auto;">
-        </section>
+            <article class="project-card">
+                <img src="images/robotics.jpg"
+                     alt="Student working on a small wheeled robotics project"
+                     width="1206"
+                     height="2147">
+                <div class="project-card-body">
+                    <p class="project-number">PROJECT 03</p>
+                    <h2>Robotics</h2>
+                    <p>
+                        This project allowed me to explore robotics and the
+                        application of engineering principles. It helped me
+                        understand how technology can be used to solve
+                        practical problems.
+                    </p>
+                </div>
+            </article>
+        </div>
 
     </main>
 
